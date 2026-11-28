@@ -1,0 +1,28 @@
+# --- Secrets: real connection settings stay on your machine ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# --- Editors and OS files ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs and local output ---
+*.log
+
+# --- AI assistant working files ---
+.claude/
+CLAUDE.md
